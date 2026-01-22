@@ -1,0 +1,3 @@
+../Core/Inc/lights.c:14:9:LIGHTS_Read	32	static
+../Core/Inc/lights.c:38:9:LIGHTS_Init	32	static
+../Core/Inc/lights.c:52:9:LIGHTS_Write	32	static
